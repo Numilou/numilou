@@ -1,10 +1,5 @@
 <h3 align="center">Hi there 👋, I'm <a href="mailto:dariaivanova0002@gmail.com">Daria </a></h3>
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1GOfrM4Y7z8SrKW_QyY19z19JNjXGOguh/view?usp=sharing">
-    <img src="https://github.com/Numilou/images/blob/main/icon-cv.png" alt="CV" width="60" height="60"/>
-  </a>
-</p>
 
 <h2>:woman_technologist: About Me</h2>
 
